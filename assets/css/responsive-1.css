@@ -1,0 +1,251 @@
+
+
+
+
+
+
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (max-width: 1400px) {  
+
+}
+
+ /* X-Large devices (large desktops, 1200px and up) */
+@media (max-width: 1200px) {  
+/* menu start */
+    .container {
+    width: 960px;
+    }
+
+    .second-container {
+        width:calc(76.74%);
+    }
+
+
+    .main ul li a{
+        display:none;
+    }
+    /* menu end */
+    /* isponser start */
+
+    .second-container .boxes {
+            width:calc((100% / 4) - (30px));
+    }
+    /* isponser end */
+
+    /* discover start */
+    .discover .container .second-container  .discover-items {
+                    width: calc((100% / 2) - (40px));
+    }
+    .discover .gap-10 {
+              gap:40px;
+    }
+    /* discover end */
+
+      /* discover start */
+    .customer .container  .second-container .customer-item i {
+        display: none;
+    }
+      /* discover end */
+
+    /* advantage start */
+
+    .advantage .container .second-container .advantage-logo .item {
+                    width: calc((100% / 2) - (10px));
+    }
+    /* advantage end */
+
+
+    
+   
+}
+
+
+/* Large devices (desktops, 992px and up) */
+@media (max-width: 992px) { 
+/* menu start */
+
+    .container {
+    width:720px;
+ }
+/* menu end */
+/* hero start */
+
+  .w-50 {
+    width:100%;
+ }
+ .w-50 img {
+    display:none;
+ }
+ .hero .container .p-d-n-50 {
+     padding-top: 0px;
+ }
+ /* hero end */
+    /* isponser start */
+ .second-container {
+        width:calc(76.74%);
+    }
+
+    .second-container .boxes {
+            width:calc((100% / 2) - (30px));
+            height: 160px;
+    }
+  /* isponser end */
+
+    /* investor start */
+    .investor .container .second-container  .investor-text {
+                width: 100%;
+                margin-bottom: 10px;
+    }
+
+    .investor .container .second-container .investor-item .item {
+                    width: calc((100% / 2) - (60px));
+                    
+                }
+
+    .investor .container .second-container .investor-item {
+
+        .two {
+            margin-top: 20px;
+        }
+    }
+
+    /* investor end */
+
+    /* customer start */
+    .customer .container  .second-container .customer-item {
+                width: calc(100%);
+
+                 .quot{
+                    display:block;
+                }
+    }
+
+    /* customer end */
+
+    /* message start */
+    .message .container .second-container .flex {
+        flex-direction: column;
+    }
+
+    .message .container .second-container .message-contact {
+                width: calc((100%) - (30px));
+    }
+
+    .message .container .second-container .message-text .flex {
+        flex-direction: row;
+    }
+
+    .message .container .second-container .message-text {
+        width: calc((60%) - (30px));
+    }
+
+    .message .container .second-container .message-contact form input[type="checkbox"]{
+        display: none;
+    }
+
+    /* message end */
+
+
+}
+
+
+/* Medium devices (tablets, 768px and up) */
+@media (max-width: 768px) { 
+    
+/* menu start */
+    .container {
+    width:540px;
+}
+/* menu end */
+/* isposer start */
+
+.second-container {
+        width:100%;
+    }
+.second-container .boxes {
+            width:calc((100% / 2) - (30px));
+            height: 160px;
+    }
+    /* isponser end */
+    /* discover start */
+    .discover .container .second-container  .discover-items {
+                    width: calc(100%) ;
+    }
+    /* discover end */
+
+    /* advantage start */
+    .advantage  .container  .second-container  .advantage-text p {
+                    width: 100%;
+    }
+    /* advantage end */
+
+    
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (max-width: 576px) { 
+
+    /* menu start */
+    .container {
+    width:100%;
+    padding:0 15px;
+}
+.btn a:first-child{
+    display:none;
+}
+    /* menu end */
+    /* isponser start */
+.second-container {
+        width:100%;
+    }
+.second-container .boxes {
+            width:calc((100%) - (100px));
+            height: 160px;
+            margin: 0 auto;
+    }
+    /* isponser end */
+
+    /* investor start */
+    .investor .container .second-container .investor-item .item {
+                    width: calc(100%);
+                    
+                }
+/* investor end */
+
+    /* discover start */
+    .customer .container  .second-container .customer-item i {
+        display: none;
+    }
+
+    /* discover end */
+
+     /* discover start */
+    .customer .container  .second-container .customer-item .quot {
+        display: none;
+    }
+      /* discover end */
+
+      /* advantage start */
+
+    .advantage .container .second-container .advantage-logo .item {
+                    width: calc((100%) - (10px));
+    }
+    /* advantage end */
+
+    /* message start */
+    .message .container .second-container .message-text .flex .image {
+        display: none;
+    }
+    
+    /* message end */
+
+    /* footer start */
+
+    footer .container .second-container .flex {
+        flex-direction: column;
+    }
+    /* footer end */
+
+
+}
